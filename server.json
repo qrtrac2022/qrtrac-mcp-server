@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.qrtrac/qrtrac",
+  "title": "QRTRAC",
+  "description": "Create, edit and track dynamic QR codes, vCards and link lists, and get scan analytics.",
+  "version": "2.0.0",
+  "websiteUrl": "https://qrtrac.com",
+  "icons": [
+    { "src": "https://qrtrac.com/favicon-v2.svg", "mimeType": "image/svg+xml" },
+    { "src": "https://qrtrac.com/favicon-v2.png", "mimeType": "image/png" }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.qrtrac.com/mcp"
+    }
+  ]
+}
